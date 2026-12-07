@@ -1,0 +1,12 @@
+# Project rules
+- C# / .NET 8 / WPF. Target framework: net8.0-windows. x64.
+- Windows 10 version 2004+ and Windows 11.
+- ONE feature per change. `dotnet build` must succeed before you finish.
+- Event-driven only. No polling loops. No Thread.Sleep for status updates.
+- No Electron. No WebView2 (except the future web-drawer feature).
+- Lazy-load panels; release memory when a panel closes.
+- Never steal keyboard focus. Never inject into other processes.
+- No new NuGet packages without asking me first.
+- Small files. Plain code. Comment every P/Invoke call.
+- Do not add features that are not listed in docs/SPEC.md.
+- Read AGENTS.md before every task.
